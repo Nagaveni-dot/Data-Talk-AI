@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DATA TALK AI
 PS16: Natural Language Data Explorer. Ask questions about any CSV or Excel file in plain English.
 
@@ -49,3 +50,6 @@ no "or" between number conditions, first Excel sheet only.
 ## Future
 Optional LLM that turns harder questions into the same safe operations (plug in at `query_engine.answer`),
 follow-up memory, date trends, multiple sheets.
+=======
+# Data-Talk-AI
+>>>>>>> 37364f672c6cf8c7ef2614c770e9081c183e7f2d
